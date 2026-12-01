@@ -1,5 +1,149 @@
 [
   {
+    "id": "claude-5-5-sonnet",
+    "name": "Claude Sonnet 5.5",
+    "provider": "Anthropic",
+    "category": "Coding",
+    "inputPricePerMillion": 2,
+    "outputPricePerMillion": 10,
+    "cachedInputPricePerMillion": 0.1,
+    "contextWindow": 1000000,
+    "maxOutputTokens": 128000,
+    "officialSourceUrl": "https://www.anthropic.com/pricing",
+    "mmluScore": null,
+    "codingBenchmark": null,
+    "description": "Anthropic's official replacement for retired Claude 4.5 Sonnet—delivering 1M context, 128k output, and 33% lower base pricing ($2/$10) with 95% cache read discounts.",
+    "bestFor": "Production agentic coding, Claude 4.5 Sonnet migrations, long-context software engineering"
+  },
+  {
+    "id": "claude-5-5-opus",
+    "name": "Claude Opus 5.5",
+    "provider": "Anthropic",
+    "category": "Flagship",
+    "inputPricePerMillion": 4,
+    "outputPricePerMillion": 20,
+    "cachedInputPricePerMillion": 0.2,
+    "contextWindow": 1000000,
+    "maxOutputTokens": 128000,
+    "officialSourceUrl": "https://www.anthropic.com/pricing",
+    "mmluScore": null,
+    "codingBenchmark": null,
+    "description": "Anthropic's heaviest frontier reasoning tier with 1M token context, $0.20/M cache reads, and deep multi-step autonomous execution.",
+    "bestFor": "Complex multi-agent orchestration, deep R&D, architecture audits"
+  },
+  {
+    "id": "gpt-6-2-sol",
+    "name": "GPT-6.2 Sol",
+    "provider": "OpenAI",
+    "category": "Reasoning",
+    "inputPricePerMillion": 2,
+    "outputPricePerMillion": 10,
+    "cachedInputPricePerMillion": 0.1,
+    "contextWindow": 1050000,
+    "maxOutputTokens": 128000,
+    "officialSourceUrl": "https://openai.com/api/pricing",
+    "mmluScore": null,
+    "codingBenchmark": null,
+    "description": "OpenAI's versatile flagship and official migration target for retiring GPT-5 and o3 models, featuring 1.05M context and $0.10/M prompt cache reads.",
+    "bestFor": "GPT-5 & o3 migrations, autonomous Responses API agents, multi-step coding"
+  },
+  {
+    "id": "gpt-6-1-terra",
+    "name": "GPT-6.1 Terra",
+    "provider": "OpenAI",
+    "category": "Flagship",
+    "inputPricePerMillion": 1,
+    "outputPricePerMillion": 5,
+    "cachedInputPricePerMillion": 0.05,
+    "contextWindow": 1050000,
+    "maxOutputTokens": 128000,
+    "officialSourceUrl": "https://openai.com/api/pricing",
+    "mmluScore": null,
+    "codingBenchmark": null,
+    "description": "OpenAI's fast, cost-efficient mid-tier model and recommended upgrade path for retiring GPT-5 mini workloads.",
+    "bestFor": "Visual reasoning, precise computer use, GPT-5 mini migration"
+  },
+  {
+    "id": "gpt-6-luna",
+    "name": "GPT-6 Luna",
+    "provider": "OpenAI",
+    "category": "Fast & Cheap",
+    "inputPricePerMillion": 0.1,
+    "outputPricePerMillion": 0.5,
+    "cachedInputPricePerMillion": 0.01,
+    "contextWindow": 1050000,
+    "maxOutputTokens": 128000,
+    "officialSourceUrl": "https://openai.com/api/pricing",
+    "mmluScore": null,
+    "codingBenchmark": null,
+    "description": "OpenAI's ultra-budget 1.05M-context workhorse replacing GPT-5 nano with sub-cent cached reads ($0.01/M).",
+    "bestFor": "High-volume extraction, fast routing, cost-sensitive batch classification"
+  },
+  {
+    "id": "gemini-4-argon",
+    "name": "Gemini 4 Argon",
+    "provider": "Google",
+    "category": "Flagship",
+    "inputPricePerMillion": 4,
+    "outputPricePerMillion": 20,
+    "cachedInputPricePerMillion": 0.2,
+    "contextWindow": 1048576,
+    "maxOutputTokens": 65536,
+    "officialSourceUrl": "https://cloud.google.com/vertex-ai/generative-ai/pricing",
+    "mmluScore": null,
+    "codingBenchmark": null,
+    "description": "Google's Pro-class Gemini 4 model (updated Dec 1, 2026 from $2/$10 intro rate to $4/$20 standard pricing) with 1M unified context.",
+    "bestFor": "General enterprise knowledge work, multimodal synthesis, long-context analysis"
+  },
+  {
+    "id": "gemini-4-carbon",
+    "name": "Gemini 4 Carbon",
+    "provider": "Google",
+    "category": "Reasoning",
+    "inputPricePerMillion": 4,
+    "outputPricePerMillion": 20,
+    "cachedInputPricePerMillion": 0.2,
+    "contextWindow": 1048576,
+    "maxOutputTokens": 65536,
+    "officialSourceUrl": "https://cloud.google.com/vertex-ai/generative-ai/pricing",
+    "mmluScore": null,
+    "codingBenchmark": null,
+    "description": "Google's heavy reasoning and cybersecurity flagship (updated Dec 1, 2026 to $4/$20 standard pricing) with deep verification loops.",
+    "bestFor": "Complex multi-step coding, cybersecurity audits, deep scientific reasoning"
+  },
+  {
+    "id": "gemini-4-neon",
+    "name": "Gemini 4 Neon",
+    "provider": "Google",
+    "category": "Coding",
+    "inputPricePerMillion": 3,
+    "outputPricePerMillion": 15,
+    "cachedInputPricePerMillion": 0.15,
+    "contextWindow": 1048576,
+    "maxOutputTokens": 65536,
+    "officialSourceUrl": "https://cloud.google.com/vertex-ai/generative-ai/pricing",
+    "mmluScore": null,
+    "codingBenchmark": null,
+    "description": "Google's mid-tier Gemini 4 coding and agentic engine offering adjustable reasoning effort and $0.15/M context cache reads.",
+    "bestFor": "Agentic coding workflows, cost-balanced Gemini 4 deployments"
+  },
+  {
+    "id": "gemini-4-hydrogen",
+    "name": "Gemini 4 Hydrogen",
+    "provider": "Google",
+    "category": "Fast & Cheap",
+    "inputPricePerMillion": 1.5,
+    "outputPricePerMillion": 7.5,
+    "cachedInputPricePerMillion": 0.075,
+    "contextWindow": 1048576,
+    "maxOutputTokens": 65536,
+    "officialSourceUrl": "https://cloud.google.com/vertex-ai/generative-ai/pricing",
+    "mmluScore": null,
+    "codingBenchmark": null,
+    "description": "Google's efficient Gemini 4 workhorse powering Antigravity and high-throughput developer workflows at $1.50/$7.50 with 1M unified context.",
+    "bestFor": "Daily coding copilots, interactive tool use, cost-efficient reasoning"
+  },
+  {
     "id": "gpt-5",
     "name": "GPT-5",
     "provider": "OpenAI",
@@ -12,8 +156,8 @@
     "officialSourceUrl": "https://openai.com/api/pricing",
     "mmluScore": 92.5,
     "codingBenchmark": "SWE-bench: 74.5%",
-    "description": "OpenAI’s premier frontier flagship unifying autonomous tool calling, multi-turn reasoning, and sub-dollar prompt caching.",
-    "bestFor": "Autonomous agent pipelines, complex multi-modal reasoning, enterprise production systems"
+    "description": "OpenAI's previous frontier flagship scheduled for API shutdown on Dec 11, 2026. Official migration path is GPT-6.2 Sol.",
+    "bestFor": "Legacy GPT-5 migration budgeting toward GPT-6.2 Sol"
   },
   {
     "id": "claude-4-5-sonnet",
@@ -28,8 +172,8 @@
     "officialSourceUrl": "https://www.anthropic.com/pricing",
     "mmluScore": 91.8,
     "codingBenchmark": "SWE-bench: 76.5%",
-    "description": "Anthropic’s benchmark-leading hybrid reasoning model with native computer use and dynamic context reflection.",
-    "bestFor": "Agentic software engineering, large-scale code synthesis, multi-agent coordination"
+    "description": "Retired by Anthropic on Nov 30, 2026. Replaced by Claude Sonnet 5.5 at 33% lower token rates ($2/$10) and 5x larger context.",
+    "bestFor": "Migration cost comparison against Claude Sonnet 5.5"
   },
   {
     "id": "gemini-3-1-pro",
@@ -44,7 +188,7 @@
     "officialSourceUrl": "https://cloud.google.com/vertex-ai/generative-ai/pricing",
     "mmluScore": 91,
     "codingBenchmark": "SWE-bench: 74.8%",
-    "description": "Google DeepMind’s official preview foundation model delivering an industry-leading 2M token context window.",
+    "description": "Google DeepMind's official preview foundation model delivering an industry-leading 2M token context window.",
     "bestFor": "Full-repository codebase analysis, multi-hour video and audio understanding, enterprise document intelligence"
   },
   {
@@ -60,7 +204,7 @@
     "officialSourceUrl": "https://x.ai/api",
     "mmluScore": 90.5,
     "codingBenchmark": "SWE-bench: 72.5%",
-    "description": "xAI’s official flagship reasoning model featuring a 500k context window and competitive $2.00/$6.00 rate structure.",
+    "description": "xAI's official flagship reasoning model featuring a 500k context window and competitive $2.00/$6.00 rate structure.",
     "bestFor": "Mathematical modeling, high-precision STEM deduction, high-throughput logic extraction"
   },
   {
@@ -76,7 +220,7 @@
     "officialSourceUrl": "https://www.deepseek.com",
     "mmluScore": 91.2,
     "codingBenchmark": "SWE-bench: 71.0%",
-    "description": "DeepSeek’s 1M context reasoning engine offering competitive peak/off-peak inference economics.",
+    "description": "DeepSeek's 1M context reasoning engine offering competitive peak/off-peak inference economics.",
     "bestFor": "High-volume production reasoning, automated verification pipelines, budget-conscious enterprise scale"
   },
   {
@@ -92,7 +236,7 @@
     "officialSourceUrl": "https://www.anthropic.com/pricing",
     "mmluScore": 93,
     "codingBenchmark": "SWE-bench: 78.2%",
-    "description": "Anthropic’s heaviest reasoning tier reserved for deep scientific research and complex regulatory analysis.",
+    "description": "Anthropic's heaviest reasoning tier reserved for deep scientific research and complex regulatory analysis.",
     "bestFor": "Executive decision modeling, patent analysis, complex regulatory compliance synthesis"
   },
   {
@@ -108,7 +252,7 @@
     "officialSourceUrl": "https://cloud.google.com/vertex-ai/generative-ai/pricing",
     "mmluScore": 88.2,
     "codingBenchmark": "SWE-bench: 62.0%",
-    "description": "Google DeepMind’s specialized fast-reasoning tier (promotional rate card through Dec 31).",
+    "description": "Google DeepMind's specialized fast-reasoning tier (promotional rate card through Dec 31).",
     "bestFor": "High-throughput multimodal parsing, interactive streaming tools, low-latency reasoning"
   },
   {
@@ -140,7 +284,7 @@
     "officialSourceUrl": "https://www.deepseek.com",
     "mmluScore": 85.5,
     "codingBenchmark": "SWE-bench: 52.0%",
-    "description": "DeepSeek’s sub-dollar 1M context MoE workhorse for mass extraction and batch automation.",
+    "description": "DeepSeek's sub-dollar 1M context MoE workhorse for mass extraction and batch automation.",
     "bestFor": "Massive batch classification, programmatic SEO, continuous data parsing"
   },
   {
@@ -156,8 +300,8 @@
     "officialSourceUrl": "https://openai.com/api/pricing",
     "mmluScore": 88,
     "codingBenchmark": "SWE-bench: 64.0%",
-    "description": "Ultra-fast, highly optimized mini tier with native reasoning capabilities for high-throughput support.",
-    "bestFor": "Real-time conversational bots, high-volume classification, batch processing"
+    "description": "Legacy mini tier retiring Dec 11, 2026. OpenAI recommends migrating workloads to GPT-6.1 Terra.",
+    "bestFor": "Legacy GPT-5 mini migration benchmarking toward GPT-6.1 Terra"
   },
   {
     "id": "deepseek-v3",
@@ -204,8 +348,8 @@
     "officialSourceUrl": "https://openai.com/api/pricing",
     "mmluScore": 92,
     "codingBenchmark": "SWE-bench: 71.7%",
-    "description": "OpenAI’s STEM reasoning standard with prompt caching support and adjustable reasoning effort.",
-    "bestFor": "Algorithmic validation, scientific computing baseline"
+    "description": "OpenAI's legacy STEM reasoning model scheduled for shutdown on Dec 11, 2026. Migrate to GPT-6.2 Sol (with reasoning.mode: pro for o3-pro).",
+    "bestFor": "Legacy o3 migration cost planning toward GPT-6.2 Sol"
   },
   {
     "id": "grok-3",
@@ -220,7 +364,7 @@
     "officialSourceUrl": "https://x.ai/api",
     "mmluScore": 89.8,
     "codingBenchmark": "SWE-bench: 65.2%",
-    "description": "xAI’s Colossus-trained reasoning powerhouse serving as the benchmark standard for Grok 4.7 migration.",
+    "description": "xAI's Colossus-trained reasoning powerhouse serving as the benchmark standard for Grok 4.7 migration.",
     "bestFor": "Mathematical validation and uncensored enterprise chat baseline"
   },
   {
@@ -316,7 +460,7 @@
     "officialSourceUrl": "https://cloud.google.com/vertex-ai/generative-ai/pricing",
     "mmluScore": 84.5,
     "codingBenchmark": "SWE-bench: 42.0%",
-    "description": "Google’s multimodal speed demon featuring a 1M context window and rock-bottom caching costs.",
+    "description": "Google's multimodal speed demon featuring a 1M context window and rock-bottom caching costs.",
     "bestFor": "Long-document RAG, low-latency audio/video processing, enterprise pipelines"
   },
   {
