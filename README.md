@@ -1,12 +1,13 @@
 # LLM Pricing & Benchmarks Open Dataset
 
 [![ModelPricing](https://modelpricing.xyz/api/badge)](https://modelpricing.xyz)
+[![Product Hunt](https://img.shields.io/badge/Product%20Hunt-Live%20Launch-da552f.svg)](https://www.producthunt.com/products/modelpricing-xyz?launch=modelpricing-xyz)
 [![License: MIT](https://img.shields.io/badge/License-MIT-blue.svg)](LICENSE)
 [![Dataset License: CC BY 4.0](https://img.shields.io/badge/Dataset-CC%20BY%204.0-lightgrey.svg)](https://creativecommons.org/licenses/by/4.0/)
-[![Model Count](https://img.shields.io/badge/Models-23%20Frontier-brightgreen.svg)](#dataset-schema)
+[![Model Count](https://img.shields.io/badge/Models-32%20Frontier-brightgreen.svg)](#dataset-schema)
 [![Website: modelpricing.xyz](https://img.shields.io/badge/Website-modelpricing.xyz-indigo.svg)](https://modelpricing.xyz)
 
-Standardized, schema-validated dataset of frontier foundation model API pricing, KV prompt caching discounts, context windows, output limits, and verified coding benchmark scores. Curated and maintained by [ModelPricing.xyz](https://modelpricing.xyz).
+Standardized, schema-validated dataset of frontier foundation model API pricing, KV prompt caching discounts, context windows, output limits, and verified coding benchmark scores—now updated for **December 2026** (**Claude Sonnet 5.5**, **Claude Opus 5.5**, **GPT-6.2 Sol**, **GPT-6.1 Terra**, **GPT-6 Luna**, and **Gemini 4 Argon / Carbon / Neon / Hydrogen**). Curated and maintained by [ModelPricing.xyz](https://modelpricing.xyz).
 
 Visit the live interactive token budget calculator and prompt caching simulator at **[https://modelpricing.xyz](https://modelpricing.xyz)**.
 
@@ -25,7 +26,7 @@ This repository provides developers, AI researchers, and cloud finops engineers 
 
 ## Dataset Files
 
-- **`data/models.json`**: Complete array of 23 foundation model specifications conforming to Draft-07 JSON Schema.
+- **`data/models.json`**: Complete array of 32 foundation model specifications conforming to Draft-07 JSON Schema.
 - **`data/models.csv`**: Synchronized tabular CSV export suitable for spreadsheet, SQL, or Pandas analysis.
 - **`schemas/catalog.schema.json`**: Official JSON Schema specification validating the models catalog array.
 - **`schemas/model.schema.json`**: Official JSON Schema specification validating individual model objects.
@@ -134,19 +135,19 @@ console.table(reasoningModels);
 Query live 2026 rates directly via our free, CORS-enabled public JSON API:
 
 ```bash
-# Fetch all 23+ models
+# Fetch all 32 models
 curl -s https://modelpricing.xyz/api/pricing.json
 
 # Filter by provider or specific model
 curl -s "https://modelpricing.xyz/api/pricing.json?provider=anthropic"
-curl -s "https://modelpricing.xyz/api/pricing.json?model=gpt-5"
+curl -s "https://modelpricing.xyz/api/pricing.json?model=claude-5-5-sonnet"
 ```
 
 Embed live auto-updating SVG pricing badges in your own GitHub `README.md`:
 
 ```markdown
-[![Claude 4.5 Sonnet](https://modelpricing.xyz/api/badge?model=claude-4-5-sonnet)](https://modelpricing.xyz)
-[![DeepSeek R1](https://modelpricing.xyz/api/badge?model=deepseek-r1)](https://modelpricing.xyz)
+[![Claude Sonnet 5.5](https://modelpricing.xyz/api/badge?model=claude-5-5-sonnet)](https://modelpricing.xyz)
+[![GPT-6.2 Sol](https://modelpricing.xyz/api/badge?model=gpt-6-2-sol)](https://modelpricing.xyz)
 ```
 
 ### 4. cURL & jq (Raw GitHub Files)
