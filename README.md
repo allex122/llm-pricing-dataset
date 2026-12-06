@@ -4,10 +4,10 @@
 [![Product Hunt](https://img.shields.io/badge/Product%20Hunt-Live%20Launch-da552f.svg)](https://www.producthunt.com/products/modelpricing-xyz?launch=modelpricing-xyz)
 [![License: MIT](https://img.shields.io/badge/License-MIT-blue.svg)](LICENSE)
 [![Dataset License: CC BY 4.0](https://img.shields.io/badge/Dataset-CC%20BY%204.0-lightgrey.svg)](https://creativecommons.org/licenses/by/4.0/)
-[![Model Count](https://img.shields.io/badge/Models-32%20Frontier-brightgreen.svg)](#dataset-schema)
+[![Model Count](https://img.shields.io/badge/Models-35%20Frontier-brightgreen.svg)](#dataset-schema)
 [![Website: modelpricing.xyz](https://img.shields.io/badge/Website-modelpricing.xyz-indigo.svg)](https://modelpricing.xyz)
 
-Standardized, schema-validated dataset of frontier foundation model API pricing, KV prompt caching discounts, context windows, output limits, and verified coding benchmark scores—now updated for **December 2026** (**Claude Sonnet 5.5**, **Claude Opus 5.5**, **GPT-6.2 Sol**, **GPT-6.1 Terra**, **GPT-6 Luna**, and **Gemini 4 Argon / Carbon / Neon / Hydrogen**). Curated and maintained by [ModelPricing.xyz](https://modelpricing.xyz).
+Standardized, schema-validated dataset of frontier foundation model API pricing, KV prompt caching discounts, context windows, output limits, and verified coding benchmark scores—now updated for **December 2026** (**Claude Fable 5.2**, **Claude Opus/Sonnet/Haiku 5.5**, **GPT-6.2 Astra/Sol**, **GPT-6.1 Terra**, **GPT-6 Luna**, and **Gemini 4 Argon / Carbon / Neon / Hydrogen**). Curated and maintained by [ModelPricing.xyz](https://modelpricing.xyz).
 
 Visit the live interactive token budget calculator and prompt caching simulator at **[https://modelpricing.xyz](https://modelpricing.xyz)**.
 
@@ -26,7 +26,7 @@ This repository provides developers, AI researchers, and cloud finops engineers 
 
 ## Dataset Files
 
-- **`data/models.json`**: Complete array of 32 foundation model specifications conforming to Draft-07 JSON Schema.
+- **`data/models.json`**: Complete array of 35 foundation model specifications conforming to Draft-07 JSON Schema.
 - **`data/models.csv`**: Synchronized tabular CSV export suitable for spreadsheet, SQL, or Pandas analysis.
 - **`schemas/catalog.schema.json`**: Official JSON Schema specification validating the models catalog array.
 - **`schemas/model.schema.json`**: Official JSON Schema specification validating individual model objects.
