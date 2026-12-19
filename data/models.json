@@ -92,8 +92,8 @@
     "officialSourceUrl": "https://cloud.google.com/vertex-ai/generative-ai/pricing",
     "mmluScore": null,
     "codingBenchmark": null,
-    "description": "Google's Pro-class Gemini 4 model (updated Dec 1, 2026 from $2/$10 intro rate to $4/$20 standard pricing) with 1M unified context.",
-    "bestFor": "General enterprise knowledge work, multimodal synthesis, long-context analysis"
+    "description": "Deprecated by Google: from 15 Dec 2026 Gemini 4 Argon is no longer selectable in Google AI Studio and API requests to gemini-4-argon route automatically to Gemini 4 Carbon at Carbon rates ($4/$20 per 1M, cached $0.20).",
+    "bestFor": "Migration reference only — use Gemini 4 Carbon for new Gemini API work"
   },
   {
     "id": "gemini-4-carbon",
@@ -192,6 +192,38 @@
     "bestFor": "Frontier scientific R&D, autonomous software verification, hardest reasoning benchmarks"
   },
   {
+    "id": "gpt-6-3-astra",
+    "name": "GPT-6.3 Astra",
+    "provider": "OpenAI",
+    "category": "Reasoning",
+    "inputPricePerMillion": 8,
+    "outputPricePerMillion": 40,
+    "cachedInputPricePerMillion": 0.4,
+    "contextWindow": 1050000,
+    "maxOutputTokens": 128000,
+    "officialSourceUrl": "https://developers.openai.com/api/docs/models/gpt-6.3-astra",
+    "mmluScore": null,
+    "codingBenchmark": null,
+    "description": "OpenAI's flagship GPT-6.3 reasoning model released 11 Dec 2026 for complex coding, visual design and research, at the same standard rate as GPT-6.2 Astra ($8/$40, cached input $0.40) with 1.05M context and 128k output.",
+    "bestFor": "Hardest coding and reasoning work, long-running research agents, GPT-6.2 Astra migrations"
+  },
+  {
+    "id": "muse-ember-1-1",
+    "name": "Muse Ember 1.1",
+    "provider": "Meta",
+    "category": "Fast & Cheap",
+    "inputPricePerMillion": 0.07,
+    "outputPricePerMillion": 0.35,
+    "cachedInputPricePerMillion": 0.002,
+    "contextWindow": 1048576,
+    "maxOutputTokens": 524288,
+    "officialSourceUrl": "https://research.meta.ai/blog/muse-ember-1-1",
+    "mmluScore": null,
+    "codingBenchmark": null,
+    "description": "Meta's smallest Muse model, released 8 Dec 2026 on the Meta Model API (muse-ember-1.1) at $0.07/$0.35 per 1M tokens with $0.002 cached reads and no long-context premium across 1,048,576 context; free through 15 Dec 2026, standard rates after.",
+    "bestFor": "High-volume agent subagent work, tool calls, coding subtasks, long-document reading"
+  },
+  {
     "id": "gpt-5",
     "name": "GPT-5",
     "provider": "OpenAI",
@@ -204,7 +236,7 @@
     "officialSourceUrl": "https://openai.com/api/pricing",
     "mmluScore": 92.5,
     "codingBenchmark": "SWE-bench: 74.5%",
-    "description": "OpenAI's previous frontier flagship scheduled for API shutdown on Dec 11, 2026. Official migration path is GPT-6.2 Sol.",
+    "description": "OpenAI's previous frontier flagship, shut down in the API on 11 Dec 2026. Official migration path is GPT-6.2 Sol.",
     "bestFor": "Legacy GPT-5 migration budgeting toward GPT-6.2 Sol"
   },
   {
@@ -260,15 +292,15 @@
     "name": "DeepSeek V4 Pro",
     "provider": "DeepSeek",
     "category": "Reasoning",
-    "inputPricePerMillion": 0.5,
-    "outputPricePerMillion": 2,
-    "cachedInputPricePerMillion": 0.1,
+    "inputPricePerMillion": 1.32,
+    "outputPricePerMillion": 3.96,
+    "cachedInputPricePerMillion": 0.044,
     "contextWindow": 1000000,
-    "maxOutputTokens": 16384,
-    "officialSourceUrl": "https://www.deepseek.com",
-    "mmluScore": 91.2,
-    "codingBenchmark": "SWE-bench: 71.0%",
-    "description": "DeepSeek's 1M context reasoning engine offering competitive peak/off-peak inference economics.",
+    "maxOutputTokens": 384000,
+    "officialSourceUrl": "https://api-docs.deepseek.com/quick_start/pricing/",
+    "mmluScore": null,
+    "codingBenchmark": null,
+    "description": "DeepSeek V4 Pro (DeepSeek-V4-Pro-0813) at peak $1.32/$3.96 per 1M tokens, cached hit $0.044; off-peak rates are half. 1M context, 384K max output.",
     "bestFor": "High-volume production reasoning, automated verification pipelines, budget-conscious enterprise scale"
   },
   {
@@ -321,19 +353,19 @@
   },
   {
     "id": "deepseek-flash",
-    "name": "DeepSeek Flash (V4.1)",
+    "name": "DeepSeek Flash (V4.1-1214)",
     "provider": "DeepSeek",
     "category": "Fast & Cheap",
-    "inputPricePerMillion": 0.12,
-    "outputPricePerMillion": 0.36,
-    "cachedInputPricePerMillion": 0.03,
+    "inputPricePerMillion": 0.3,
+    "outputPricePerMillion": 1.2,
+    "cachedInputPricePerMillion": 0.006,
     "contextWindow": 1000000,
-    "maxOutputTokens": 8192,
-    "officialSourceUrl": "https://www.deepseek.com",
-    "mmluScore": 85.5,
-    "codingBenchmark": "SWE-bench: 52.0%",
-    "description": "DeepSeek's sub-dollar 1M context MoE workhorse for mass extraction and batch automation.",
-    "bestFor": "Massive batch classification, programmatic SEO, continuous data parsing"
+    "maxOutputTokens": 384000,
+    "officialSourceUrl": "https://api-docs.deepseek.com/quick_start/pricing/",
+    "mmluScore": null,
+    "codingBenchmark": null,
+    "description": "DeepSeek-V4.1-Flash-1214 (updated 14 Dec 2026, API ID deepseek-flash) at peak $0.30/$1.20 per 1M tokens, cached hit $0.006; off-peak rates are half. 1M context, 384K max output.",
+    "bestFor": "Long-horizon agent and computer-use work, mass extraction, batch automation"
   },
   {
     "id": "gpt-5-mini",
@@ -348,7 +380,7 @@
     "officialSourceUrl": "https://openai.com/api/pricing",
     "mmluScore": 88,
     "codingBenchmark": "SWE-bench: 64.0%",
-    "description": "Legacy mini tier retiring Dec 11, 2026. OpenAI recommends migrating workloads to GPT-6.1 Terra.",
+    "description": "Legacy mini tier shut down 11 Dec 2026. OpenAI recommends migrating workloads to GPT-6.1 Terra.",
     "bestFor": "Legacy GPT-5 mini migration benchmarking toward GPT-6.1 Terra"
   },
   {
@@ -396,7 +428,7 @@
     "officialSourceUrl": "https://openai.com/api/pricing",
     "mmluScore": 92,
     "codingBenchmark": "SWE-bench: 71.7%",
-    "description": "OpenAI's legacy STEM reasoning model scheduled for shutdown on Dec 11, 2026. Migrate to GPT-6.2 Sol (with reasoning.mode: pro for o3-pro).",
+    "description": "OpenAI's legacy STEM reasoning model shut down on 11 Dec 2026. Migrate to GPT-6.2 Sol (with reasoning.mode: pro for o3-pro).",
     "bestFor": "Legacy o3 migration cost planning toward GPT-6.2 Sol"
   },
   {
