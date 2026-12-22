@@ -1,5 +1,37 @@
 [
   {
+    "id": "claude-5-6-opus",
+    "name": "Claude Opus 5.6",
+    "provider": "Anthropic",
+    "category": "Flagship",
+    "inputPricePerMillion": 4,
+    "outputPricePerMillion": 20,
+    "cachedInputPricePerMillion": 0.2,
+    "contextWindow": 1000000,
+    "maxOutputTokens": 128000,
+    "officialSourceUrl": "https://platform.claude.com/docs/en/about-claude/pricing",
+    "mmluScore": null,
+    "codingBenchmark": null,
+    "description": "Anthropic's Claude Opus 5.6, released 21 Dec 2026 at the same $4/$20 per 1M tokens as Opus 5.5, with $0.20 cache reads, 1M context and 128k max output, built for long-running agentic coding and knowledge work.",
+    "bestFor": "Long-running agentic coding, complex systems engineering, vision-heavy workflows"
+  },
+  {
+    "id": "claude-5-6-sonnet",
+    "name": "Claude Sonnet 5.6",
+    "provider": "Anthropic",
+    "category": "Coding",
+    "inputPricePerMillion": 2,
+    "outputPricePerMillion": 10,
+    "cachedInputPricePerMillion": 0.1,
+    "contextWindow": 1000000,
+    "maxOutputTokens": 128000,
+    "officialSourceUrl": "https://platform.claude.com/docs/en/about-claude/pricing",
+    "mmluScore": null,
+    "codingBenchmark": null,
+    "description": "Anthropic's Claude Sonnet 5.6, released 21 Dec 2026 at the same $2/$10 per 1M tokens as Sonnet 5.5, with $0.10 cache reads, 1M context and 128k max output; new default model on Claude Free plan.",
+    "bestFor": "Well-scoped coding, agent and enterprise workloads, high-volume production work"
+  },
+  {
     "id": "claude-5-5-sonnet",
     "name": "Claude Sonnet 5.5",
     "provider": "Anthropic",
@@ -12,7 +44,7 @@
     "officialSourceUrl": "https://www.anthropic.com/pricing",
     "mmluScore": null,
     "codingBenchmark": null,
-    "description": "Anthropic's official replacement for retired Claude 4.5 Sonnet—delivering 1M context, 128k output, and 33% lower base pricing ($2/$10) with 95% cache read discounts.",
+    "description": "Anthropic's official replacement for retired Claude 4.5 Sonnet\u2014delivering 1M context, 128k output, and 33% lower base pricing ($2/$10) with 95% cache read discounts.",
     "bestFor": "Production agentic coding, Claude 4.5 Sonnet migrations, long-context software engineering"
   },
   {
@@ -93,7 +125,7 @@
     "mmluScore": null,
     "codingBenchmark": null,
     "description": "Deprecated by Google: from 15 Dec 2026 Gemini 4 Argon is no longer selectable in Google AI Studio and API requests to gemini-4-argon route automatically to Gemini 4 Carbon at Carbon rates ($4/$20 per 1M, cached $0.20).",
-    "bestFor": "Migration reference only — use Gemini 4 Carbon for new Gemini API work"
+    "bestFor": "Migration reference only \u2014 use Gemini 4 Carbon for new Gemini API work"
   },
   {
     "id": "gemini-4-carbon",
